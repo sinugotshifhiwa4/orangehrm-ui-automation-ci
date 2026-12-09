@@ -1,0 +1,187 @@
+<testsuites id="" name="" tests="11" failures="0" skipped="0" errors="0" time="36.45044311523438">
+<testsuite name="layers/ui/authentication/Auth.admin-user.setup.ts" timestamp="2026-12-09T14:39:50.177Z" hostname="setup-admin-user" tests="1" failures="0" skipped="0" time="4.314" errors="0">
+<testcase name="Authenticate Admin User" classname="layers/ui/authentication/Auth.admin-user.setup.ts" time="4.314">
+<system-out>
+<![CDATA[2026-12-09T16:38:12+02:00 [[32minfo[39m]: Navigated to https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-12-09T16:38:12+02:00 [[32minfo[39m]: company logo state is visible
+2026-12-09T16:38:12+02:00 [[32minfo[39m]: login title state is visible
+2026-12-09T16:38:12+02:00 [[32minfo[39m]: username input filled successfully with value: ********
+2026-12-09T16:38:12+02:00 [[32minfo[39m]: password input filled successfully with value: ********
+2026-12-09T16:38:12+02:00 [[32minfo[39m]: Clicked on login button
+2026-12-09T16:38:12+02:00 [[32minfo[39m]: invalid credentials error state is hidden
+2026-12-09T16:38:14+02:00 [[32minfo[39m]: Dashboard header state is visible
+2026-12-09T16:38:14+02:00 [[32minfo[39m]: Upgrade button state is visible
+2026-12-09T16:38:14+02:00 [[32minfo[39m]: User dropdown selector state is visible
+2026-12-09T16:38:14+02:00 [[35mdebug[39m]: Authentication state saved successfully
+2026-12-09T16:38:14+02:00 [[32minfo[39m]: Authentication session state created for role: ADMIN
+
+[[ATTACHMENT|../all-blob-reports/resources/2d0c8e0878ef8fd22f1c4a0de0ed701afc84ed24.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="layers/ui/login/InvalidLogin.spec.ts" timestamp="2026-12-09T14:39:50.177Z" hostname="admin-user" tests="2" failures="0" skipped="0" time="8.33" errors="0">
+<testcase name="Invalid Login Test Suite › should display required field errors when submitting login form without credentials" classname="layers/ui/login/InvalidLogin.spec.ts" time="4.251">
+<system-out>
+<![CDATA[2026-12-09T16:38:17+02:00 [[32minfo[39m]: Navigated to https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-12-09T16:38:19+02:00 [[32minfo[39m]: company logo state is visible
+2026-12-09T16:38:19+02:00 [[32minfo[39m]: login title state is visible
+2026-12-09T16:38:19+02:00 [[32minfo[39m]: username input filled successfully with value: ********
+2026-12-09T16:38:19+02:00 [[32minfo[39m]: password input filled successfully with value: ********
+2026-12-09T16:38:19+02:00 [[32minfo[39m]: Clicked on login button
+2026-12-09T16:38:19+02:00 [[32minfo[39m]: username required error state is visible
+2026-12-09T16:38:19+02:00 [[32minfo[39m]: password required error state is visible
+2026-12-09T16:38:19+02:00 [[32minfo[39m]: Assertion Passed: Required field errors displayed when submitting login form without credentials
+
+[[ATTACHMENT|../all-blob-reports/resources/73651b4c765cb494e955be8019603fb6973fa05c.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Invalid Login Test Suite › should display invalid credentials error when submitting login form with incorrect username and password" classname="layers/ui/login/InvalidLogin.spec.ts" time="4.079">
+<system-out>
+<![CDATA[2026-12-09T16:38:21+02:00 [[32minfo[39m]: Navigated to https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-12-09T16:38:22+02:00 [[32minfo[39m]: company logo state is visible
+2026-12-09T16:38:22+02:00 [[32minfo[39m]: login title state is visible
+2026-12-09T16:38:22+02:00 [[32minfo[39m]: username input filled successfully with value: ********
+2026-12-09T16:38:22+02:00 [[32minfo[39m]: password input filled successfully with value: ********
+2026-12-09T16:38:22+02:00 [[32minfo[39m]: Clicked on login button
+2026-12-09T16:38:23+02:00 [[32minfo[39m]: invalid credentials error state is visible
+2026-12-09T16:38:23+02:00 [[32minfo[39m]: Assertion Passed: Invalid credentials error displayed when submitting login form with incorrect username and password
+
+[[ATTACHMENT|../all-blob-reports/resources/71f3cbc6262d496f6e231017578b8cdf15199d57.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="layers/ui/authentication/Auth.admin-user.setup.ts" timestamp="2026-12-09T14:39:50.177Z" hostname="setup-admin-user" tests="1" failures="0" skipped="0" time="4.88" errors="0">
+<testcase name="Authenticate Admin User" classname="layers/ui/authentication/Auth.admin-user.setup.ts" time="4.88">
+<system-out>
+<![CDATA[2026-12-09T16:38:31+02:00 [[32minfo[39m]: Navigated to https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-12-09T16:38:32+02:00 [[32minfo[39m]: company logo state is visible
+2026-12-09T16:38:32+02:00 [[32minfo[39m]: login title state is visible
+2026-12-09T16:38:32+02:00 [[32minfo[39m]: username input filled successfully with value: ********
+2026-12-09T16:38:32+02:00 [[32minfo[39m]: password input filled successfully with value: ********
+2026-12-09T16:38:32+02:00 [[32minfo[39m]: Clicked on login button
+2026-12-09T16:38:32+02:00 [[32minfo[39m]: invalid credentials error state is hidden
+2026-12-09T16:38:34+02:00 [[32minfo[39m]: Dashboard header state is visible
+2026-12-09T16:38:34+02:00 [[32minfo[39m]: Upgrade button state is visible
+2026-12-09T16:38:34+02:00 [[32minfo[39m]: User dropdown selector state is visible
+2026-12-09T16:38:34+02:00 [[35mdebug[39m]: Authentication state saved successfully
+2026-12-09T16:38:34+02:00 [[32minfo[39m]: Authentication session state created for role: ADMIN
+
+[[ATTACHMENT|../all-blob-reports/resources/d7b13edd07550223f73d1847eba1abd135c3c3c0.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="layers/ui/login/InvalidLogin.spec.ts" timestamp="2026-12-09T14:39:50.177Z" hostname="admin-user" tests="2" failures="0" skipped="0" time="8.736" errors="0">
+<testcase name="Invalid Login Test Suite › should display invalid credentials error when submitting login form with incorrect username" classname="layers/ui/login/InvalidLogin.spec.ts" time="3.586">
+<system-out>
+<![CDATA[2026-12-09T16:38:37+02:00 [[32minfo[39m]: Navigated to https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-12-09T16:38:38+02:00 [[32minfo[39m]: company logo state is visible
+2026-12-09T16:38:38+02:00 [[32minfo[39m]: login title state is visible
+2026-12-09T16:38:38+02:00 [[32minfo[39m]: username input filled successfully with value: ********
+2026-12-09T16:38:38+02:00 [[32minfo[39m]: password input filled successfully with value: ********
+2026-12-09T16:38:38+02:00 [[32minfo[39m]: Clicked on login button
+2026-12-09T16:38:39+02:00 [[32minfo[39m]: invalid credentials error state is visible
+2026-12-09T16:38:39+02:00 [[32minfo[39m]: Assertion Passed: Invalid credentials error displayed when submitting login form with incorrect username
+
+[[ATTACHMENT|../all-blob-reports/resources/c09164fdae7f449044021c3e6f750dd79e0061b3.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Invalid Login Test Suite › should display invalid credentials error when submitting login form with incorrect password" classname="layers/ui/login/InvalidLogin.spec.ts" time="5.15">
+<system-out>
+<![CDATA[2026-12-09T16:38:41+02:00 [[32minfo[39m]: Navigated to https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-12-09T16:38:41+02:00 [[32minfo[39m]: company logo state is visible
+2026-12-09T16:38:41+02:00 [[32minfo[39m]: login title state is visible
+2026-12-09T16:38:41+02:00 [[32minfo[39m]: username input filled successfully with value: ********
+2026-12-09T16:38:41+02:00 [[32minfo[39m]: password input filled successfully with value: ********
+2026-12-09T16:38:41+02:00 [[32minfo[39m]: Clicked on login button
+2026-12-09T16:38:44+02:00 [[32minfo[39m]: invalid credentials error state is visible
+2026-12-09T16:38:44+02:00 [[32minfo[39m]: Assertion Passed: Invalid credentials error displayed when submitting login form with incorrect password
+
+[[ATTACHMENT|../all-blob-reports/resources/385a8572eebe1c7598fec68ce7f0ea8c80f5589c.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="layers/ui/authentication/Auth.admin-user.setup.ts" timestamp="2026-12-09T14:39:50.177Z" hostname="setup-admin-user" tests="1" failures="0" skipped="0" time="4.333" errors="0">
+<testcase name="Authenticate Admin User" classname="layers/ui/authentication/Auth.admin-user.setup.ts" time="4.333">
+<system-out>
+<![CDATA[2026-12-09T16:38:26+02:00 [[32minfo[39m]: Navigated to https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-12-09T16:38:26+02:00 [[32minfo[39m]: company logo state is visible
+2026-12-09T16:38:26+02:00 [[32minfo[39m]: login title state is visible
+2026-12-09T16:38:26+02:00 [[32minfo[39m]: username input filled successfully with value: ********
+2026-12-09T16:38:26+02:00 [[32minfo[39m]: password input filled successfully with value: ********
+2026-12-09T16:38:27+02:00 [[32minfo[39m]: Clicked on login button
+2026-12-09T16:38:27+02:00 [[32minfo[39m]: invalid credentials error state is hidden
+2026-12-09T16:38:28+02:00 [[32minfo[39m]: Dashboard header state is visible
+2026-12-09T16:38:28+02:00 [[32minfo[39m]: Upgrade button state is visible
+2026-12-09T16:38:28+02:00 [[32minfo[39m]: User dropdown selector state is visible
+2026-12-09T16:38:28+02:00 [[35mdebug[39m]: Authentication state saved successfully
+2026-12-09T16:38:28+02:00 [[32minfo[39m]: Authentication session state created for role: ADMIN
+
+[[ATTACHMENT|../all-blob-reports/resources/513ea5b89b54ee0190765f0f6e155cd536456963.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="layers/ui/login/ValidLogin.spec.ts" timestamp="2026-12-09T14:39:50.177Z" hostname="admin-user" tests="2" failures="0" skipped="0" time="4.706" errors="0">
+<testcase name="Valid Login Test Suite › should display invalid credentials error when submitting login form with incorrect username" classname="layers/ui/login/ValidLogin.spec.ts" time="2.849">
+<system-out>
+<![CDATA[2026-12-09T16:38:32+02:00 [[32minfo[39m]: Navigated to https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-12-09T16:38:32+02:00 [[32minfo[39m]: Dashboard header state is visible
+2026-12-09T16:38:32+02:00 [[32minfo[39m]: Assertion Passed: Invalid credentials error displayed when submitting login form with incorrect username
+
+[[ATTACHMENT|../all-blob-reports/resources/e58c8d23e5650feb689b51e9b0905be1f90423da.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Valid Login Test Suite › verify page title is displayed correctly" classname="layers/ui/login/ValidLogin.spec.ts" time="1.857">
+<system-out>
+<![CDATA[2026-12-09T16:38:34+02:00 [[32minfo[39m]: Navigated to https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-12-09T16:38:34+02:00 [[32minfo[39m]: Retrieved page title
+2026-12-09T16:38:34+02:00 [[32minfo[39m]: Verified: Page title 'OrangeHRM' matches expected 'OrangeHRM'
+2026-12-09T16:38:34+02:00 [[32minfo[39m]: Assertion Passed: Page title is correctly displayed as "OrangeHRM"
+
+[[ATTACHMENT|../all-blob-reports/resources/95d27512929554b276b9580b93658e5b8d494f4f.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="layers/ui/authentication/Auth.admin-user.setup.ts" timestamp="2026-12-09T14:39:50.177Z" hostname="setup-admin-user" tests="1" failures="0" skipped="0" time="5.089" errors="0">
+<testcase name="Authenticate Admin User" classname="layers/ui/authentication/Auth.admin-user.setup.ts" time="5.089">
+<system-out>
+<![CDATA[2026-12-09T16:38:12+02:00 [[32minfo[39m]: Navigated to https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-12-09T16:38:12+02:00 [[32minfo[39m]: company logo state is visible
+2026-12-09T16:38:12+02:00 [[32minfo[39m]: login title state is visible
+2026-12-09T16:38:12+02:00 [[32minfo[39m]: username input filled successfully with value: ********
+2026-12-09T16:38:12+02:00 [[32minfo[39m]: password input filled successfully with value: ********
+2026-12-09T16:38:12+02:00 [[32minfo[39m]: Clicked on login button
+2026-12-09T16:38:12+02:00 [[32minfo[39m]: invalid credentials error state is hidden
+2026-12-09T16:38:14+02:00 [[32minfo[39m]: Dashboard header state is visible
+2026-12-09T16:38:14+02:00 [[32minfo[39m]: Upgrade button state is visible
+2026-12-09T16:38:14+02:00 [[32minfo[39m]: User dropdown selector state is visible
+2026-12-09T16:38:14+02:00 [[35mdebug[39m]: Authentication state saved successfully
+2026-12-09T16:38:14+02:00 [[32minfo[39m]: Authentication session state created for role: ADMIN
+
+[[ATTACHMENT|../all-blob-reports/resources/8f46591c036a441d831e03c8f0bc2273d89ba0c5.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="layers/ui/menuItems/Dashboard.spec.ts" timestamp="2026-12-09T14:39:50.177Z" hostname="admin-user" tests="1" failures="0" skipped="0" time="4.616" errors="0">
+<testcase name="Dashboard Test Suite › should load dashboard as the default page after successful login" classname="layers/ui/menuItems/Dashboard.spec.ts" time="4.616">
+<system-out>
+<![CDATA[2026-12-09T16:38:19+02:00 [[32minfo[39m]: Navigated to https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-12-09T16:38:19+02:00 [[32minfo[39m]: Class "active" found on element
+2026-12-09T16:38:19+02:00 [[32minfo[39m]: Verified: Dashboard is the default page with URL: /dashboard\/index/
+2026-12-09T16:38:19+02:00 [[32minfo[39m]: Assertion Passed: Dashboard is loaded as the default page with correct URL and title
+
+[[ATTACHMENT|../all-blob-reports/resources/d0a1d54ece2da3d99a09eda3e6860a4c7e18d14c.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>
