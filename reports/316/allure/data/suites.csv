@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","4361","should load dashboard as the default page after successful login","admin-user","2026-12-27","passed","2026-12-27","Dashboard Test Suite","layers/ui/menuItems/Dashboard.spec.ts","",""
+"","5188","Authenticate Admin User","setup-admin-user","2026-12-27","passed","2026-12-27","","layers/ui/authentication/Auth.admin-user.setup.ts","",""
+"","3403","should display invalid credentials error when submitting login form with incorrect username","admin-user","2026-12-27","passed","2026-12-27","Valid Login Test Suite","layers/ui/login/ValidLogin.spec.ts","",""
+"","2668","verify page title is displayed correctly","admin-user","2026-12-27","passed","2026-12-27","Valid Login Test Suite","layers/ui/login/ValidLogin.spec.ts","",""
